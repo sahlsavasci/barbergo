@@ -1,0 +1,15 @@
+:root {
+  --background: #f6f1e8;
+  --foreground: #1f1d18;
+  --surface: #fffaf2;
+  --surface-strong: #fffefb;
+  --border: #dfd2bc;
+  --muted: #6f6657;
+  --accent: #c77824;
+  --accent-strong: #9f5911;
+  --success: #22735e;
+  --warning: #b7791f;
+  --danger: #b1453b;
+  --font-sans-stack: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display-stack: "Arial Rounded MT Bold", "Trebuchet MS", "Avenir Next", sans-serif;
+}
